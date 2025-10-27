@@ -1,0 +1,121 @@
+ward_id,ward_name,issue_type,complaints_last_7d,rainfall_mm,population_density,resolved_within_sla,severity,predicted_risk_score,priority_index,action_card
+W08,Ward 8,Potholes,43,93,10939,0.45,High,76.5,81.4,"⚠️  Potholes predicted risk 76.5 in Ward 8.
+Priority Index: 81.4 | Severity: High.
+Suggested Action: Notify Potholes Dept within 6 hrs."
+W14,Ward 14,Water Leakage,41,78,10516,0.47,High,70.85,77.81,"⚠️  Water Leakage predicted risk 70.85 in Ward 14.
+Priority Index: 77.81 | Severity: High.
+Suggested Action: Notify Water Dept within 6 hrs."
+W03,Ward 3,Sewage Blockage,57,18,14542,0.6,High,71.89,77.13,"⚠️  Sewage Blockage predicted risk 71.89 in Ward 3.
+Priority Index: 77.13 | Severity: High.
+Suggested Action: Notify Sewage Dept within 6 hrs."
+W01,Ward 1,Water Leakage,36,101,9446,0.62,High,71.84,76.9,"⚠️  Water Leakage predicted risk 71.84 in Ward 1.
+Priority Index: 76.9 | Severity: High.
+Suggested Action: Notify Water Dept within 6 hrs."
+W27,Ward 27,Water Leakage,54,59,8266,0.74,High,71.77,75.66,"⚠️  Water Leakage predicted risk 71.77 in Ward 27.
+Priority Index: 75.66 | Severity: High.
+Suggested Action: Notify Water Dept within 6 hrs."
+W14,Ward 14,Streetlight Failure,54,90,13898,0.49,Medium,83.03,72.92,"⚠️  Streetlight Failure predicted risk 83.03 in Ward 14.
+Priority Index: 72.92 | Severity: Medium.
+Suggested Action: Notify Streetlight Dept within 6 hrs."
+W01,Ward 1,Potholes,28,59,13784,0.42,High,61.8,72.88,"⚠️  Potholes predicted risk 61.8 in Ward 1.
+Priority Index: 72.88 | Severity: High.
+Suggested Action: Notify Potholes Dept within 6 hrs."
+W27,Ward 27,Water Leakage,29,46,14310,0.55,High,59.91,70.45,"⚠️  Water Leakage predicted risk 59.91 in Ward 27.
+Priority Index: 70.45 | Severity: High.
+Suggested Action: Notify Water Dept within 6 hrs."
+W08,Ward 8,Water Leakage,45,100,10032,0.6,Medium,74.38,66.63,"⚠️  Water Leakage predicted risk 74.38 in Ward 8.
+Priority Index: 66.63 | Severity: Medium.
+Suggested Action: Notify Water Dept within 6 hrs."
+W27,Ward 27,Streetlight Failure,54,46,14652,0.83,Medium,73.04,63.52,"⚠️  Streetlight Failure predicted risk 73.04 in Ward 27.
+Priority Index: 63.52 | Severity: Medium.
+Suggested Action: Notify Streetlight Dept within 6 hrs."
+W27,Ward 27,Garbage Overflow,48,82,7758,0.63,Medium,68.84,63.0,"⚠️  Garbage Overflow predicted risk 68.84 in Ward 27.
+Priority Index: 63.0 | Severity: Medium.
+Suggested Action: Notify Garbage Dept within 6 hrs."
+W03,Ward 3,Sewage Blockage,14,21,12351,0.43,High,41.05,60.33,"⚠️  Sewage Blockage predicted risk 41.05 in Ward 3.
+Priority Index: 60.33 | Severity: High.
+Suggested Action: Notify Sewage Dept within 6 hrs."
+W14,Ward 14,Streetlight Failure,39,73,7165,0.48,Medium,59.8,59.08,"⚠️  Streetlight Failure predicted risk 59.8 in Ward 14.
+Priority Index: 59.08 | Severity: Medium.
+Suggested Action: Notify Streetlight Dept within 6 hrs."
+W08,Ward 8,Streetlight Failure,20,20,10411,0.65,High,42.21,58.83,"⚠️  Streetlight Failure predicted risk 42.21 in Ward 8.
+Priority Index: 58.83 | Severity: High.
+Suggested Action: Notify Streetlight Dept within 6 hrs."
+W01,Ward 1,Potholes,57,14,13209,0.85,Medium,65.11,58.57,"⚠️  Potholes predicted risk 65.11 in Ward 1.
+Priority Index: 58.57 | Severity: Medium.
+Suggested Action: Notify Potholes Dept within 6 hrs."
+W19,Ward 19,Water Leakage,27,65,13226,0.42,Medium,57.88,58.53,"⚠️  Water Leakage predicted risk 57.88 in Ward 19.
+Priority Index: 58.53 | Severity: Medium.
+Suggested Action: Notify Water Dept within 6 hrs."
+W01,Ward 1,Sewage Blockage,43,60,8669,0.66,Medium,61.23,58.14,"⚠️  Sewage Blockage predicted risk 61.23 in Ward 1.
+Priority Index: 58.14 | Severity: Medium.
+Suggested Action: Notify Sewage Dept within 6 hrs."
+W22,Ward 22,Potholes,48,40,11991,0.89,Medium,63.99,57.49,"⚠️  Potholes predicted risk 63.99 in Ward 22.
+Priority Index: 57.49 | Severity: Medium.
+Suggested Action: Notify Potholes Dept within 6 hrs."
+W14,Ward 14,Streetlight Failure,48,70,14572,0.5,Low,71.93,57.16,"⚠️  Streetlight Failure predicted risk 71.93 in Ward 14.
+Priority Index: 57.16 | Severity: Low.
+Suggested Action: Notify Streetlight Dept within 6 hrs."
+W19,Ward 19,Potholes,48,106,12569,0.89,Low,78.26,57.06,"⚠️  Potholes predicted risk 78.26 in Ward 19.
+Priority Index: 57.06 | Severity: Low.
+Suggested Action: Notify Potholes Dept within 6 hrs."
+W06,Ward 6,Potholes,44,30,14333,0.82,Medium,61.94,56.96,"⚠️  Potholes predicted risk 61.94 in Ward 6.
+Priority Index: 56.96 | Severity: Medium.
+Suggested Action: Notify Potholes Dept within 6 hrs."
+W19,Ward 19,Sewage Blockage,18,79,12386,0.46,Medium,54.26,55.96,"⚠️  Sewage Blockage predicted risk 54.26 in Ward 19.
+Priority Index: 55.96 | Severity: Medium.
+Suggested Action: Notify Sewage Dept within 6 hrs."
+W03,Ward 3,Streetlight Failure,10,10,11422,0.65,High,34.4,54.14,"⚠️  Streetlight Failure predicted risk 34.4 in Ward 3.
+Priority Index: 54.14 | Severity: High.
+Suggested Action: Notify Streetlight Dept within 6 hrs."
+W08,Ward 8,Garbage Overflow,15,14,7387,0.66,High,33.35,53.41,"⚠️  Garbage Overflow predicted risk 33.35 in Ward 8.
+Priority Index: 53.41 | Severity: High.
+Suggested Action: Notify Garbage Dept within 6 hrs."
+W08,Ward 8,Potholes,34,111,10889,0.65,Low,67.94,53.26,"⚠️  Potholes predicted risk 67.94 in Ward 8.
+Priority Index: 53.26 | Severity: Low.
+Suggested Action: Notify Potholes Dept within 6 hrs."
+W01,Ward 1,Potholes,32,99,14559,0.72,Low,68.5,52.9,"⚠️  Potholes predicted risk 68.5 in Ward 1.
+Priority Index: 52.9 | Severity: Low.
+Suggested Action: Notify Potholes Dept within 6 hrs."
+W06,Ward 6,Streetlight Failure,20,74,12388,0.88,Medium,54.35,51.81,"⚠️  Streetlight Failure predicted risk 54.35 in Ward 6.
+Priority Index: 51.81 | Severity: Medium.
+Suggested Action: Notify Streetlight Dept within 6 hrs."
+W01,Ward 1,Potholes,28,16,14519,0.82,Medium,48.03,48.62,"⚠️  Potholes predicted risk 48.03 in Ward 1.
+Priority Index: 48.62 | Severity: Medium.
+Suggested Action: Notify Potholes Dept within 6 hrs."
+W15,Ward 15,Potholes,19,45,8886,0.46,Medium,41.76,48.46,"⚠️  Potholes predicted risk 41.76 in Ward 15.
+Priority Index: 48.46 | Severity: Medium.
+Suggested Action: Notify Potholes Dept within 6 hrs."
+W22,Ward 22,Garbage Overflow,45,17,12219,0.43,Low,53.54,46.82,"⚠️  Garbage Overflow predicted risk 53.54 in Ward 22.
+Priority Index: 46.82 | Severity: Low.
+Suggested Action: Notify Garbage Dept within 6 hrs."
+W27,Ward 27,Sewage Blockage,30,20,8813,0.81,Medium,42.75,45.55,"⚠️  Sewage Blockage predicted risk 42.75 in Ward 27.
+Priority Index: 45.55 | Severity: Medium.
+Suggested Action: Notify Sewage Dept within 6 hrs."
+W01,Ward 1,Sewage Blockage,15,95,10827,0.46,Low,51.19,45.11,"⚠️  Sewage Blockage predicted risk 51.19 in Ward 1.
+Priority Index: 45.11 | Severity: Low.
+Suggested Action: Notify Sewage Dept within 6 hrs."
+W06,Ward 6,Potholes,45,16,13015,0.81,Low,54.35,43.51,"⚠️  Potholes predicted risk 54.35 in Ward 6.
+Priority Index: 43.51 | Severity: Low.
+Suggested Action: Notify Potholes Dept within 6 hrs."
+W08,Ward 8,Water Leakage,38,43,9900,0.69,Low,52.28,43.47,"⚠️  Water Leakage predicted risk 52.28 in Ward 8.
+Priority Index: 43.47 | Severity: Low.
+Suggested Action: Notify Water Dept within 6 hrs."
+W14,Ward 14,Water Leakage,44,28,11819,0.87,Low,55.09,43.35,"⚠️  Water Leakage predicted risk 55.09 in Ward 14.
+Priority Index: 43.35 | Severity: Low.
+Suggested Action: Notify Water Dept within 6 hrs."
+W06,Ward 6,Water Leakage,35,55,9712,0.88,Low,53.03,42.02,"⚠️  Water Leakage predicted risk 53.03 in Ward 6.
+Priority Index: 42.02 | Severity: Low.
+Suggested Action: Notify Water Dept within 6 hrs."
+W15,Ward 15,Potholes,15,60,13636,0.65,Low,46.18,40.21,"⚠️  Potholes predicted risk 46.18 in Ward 15.
+Priority Index: 40.21 | Severity: Low.
+Suggested Action: Notify Potholes Dept within 6 hrs."
+W06,Ward 6,Streetlight Failure,32,40,7225,0.69,Low,43.97,38.48,"⚠️  Streetlight Failure predicted risk 43.97 in Ward 6.
+Priority Index: 38.48 | Severity: Low.
+Suggested Action: Notify Streetlight Dept within 6 hrs."
+W14,Ward 14,Garbage Overflow,14,61,8312,0.42,Low,38.67,38.0,"⚠️  Garbage Overflow predicted risk 38.67 in Ward 14.
+Priority Index: 38.0 | Severity: Low.
+Suggested Action: Notify Garbage Dept within 6 hrs."
+W27,Ward 27,Water Leakage,22,37,8825,0.61,Low,38.68,36.11,"⚠️  Water Leakage predicted risk 38.68 in Ward 27.
+Priority Index: 36.11 | Severity: Low.
+Suggested Action: Notify Water Dept within 6 hrs."

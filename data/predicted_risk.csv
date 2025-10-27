@@ -1,0 +1,41 @@
+ward_id,ward_name,issue_type,complaints_last_7d,rainfall_mm,population_density,resolved_within_sla,severity,predicted_risk_score
+W14,Ward 14,Streetlight Failure,54,90,13898,0.49,Medium,83.03
+W19,Ward 19,Potholes,48,106,12569,0.89,Low,78.26
+W08,Ward 8,Potholes,43,93,10939,0.45,High,76.5
+W08,Ward 8,Water Leakage,45,100,10032,0.6,Medium,74.38
+W27,Ward 27,Streetlight Failure,54,46,14652,0.83,Medium,73.04
+W14,Ward 14,Streetlight Failure,48,70,14572,0.5,Low,71.93
+W03,Ward 3,Sewage Blockage,57,18,14542,0.6,High,71.89
+W01,Ward 1,Water Leakage,36,101,9446,0.62,High,71.84
+W27,Ward 27,Water Leakage,54,59,8266,0.74,High,71.77
+W14,Ward 14,Water Leakage,41,78,10516,0.47,High,70.85
+W27,Ward 27,Garbage Overflow,48,82,7758,0.63,Medium,68.84
+W01,Ward 1,Potholes,32,99,14559,0.72,Low,68.5
+W08,Ward 8,Potholes,34,111,10889,0.65,Low,67.94
+W01,Ward 1,Potholes,57,14,13209,0.85,Medium,65.11
+W22,Ward 22,Potholes,48,40,11991,0.89,Medium,63.99
+W06,Ward 6,Potholes,44,30,14333,0.82,Medium,61.94
+W01,Ward 1,Potholes,28,59,13784,0.42,High,61.8
+W01,Ward 1,Sewage Blockage,43,60,8669,0.66,Medium,61.23
+W27,Ward 27,Water Leakage,29,46,14310,0.55,High,59.91
+W14,Ward 14,Streetlight Failure,39,73,7165,0.48,Medium,59.8
+W19,Ward 19,Water Leakage,27,65,13226,0.42,Medium,57.88
+W14,Ward 14,Water Leakage,44,28,11819,0.87,Low,55.09
+W06,Ward 6,Streetlight Failure,20,74,12388,0.88,Medium,54.35
+W06,Ward 6,Potholes,45,16,13015,0.81,Low,54.35
+W19,Ward 19,Sewage Blockage,18,79,12386,0.46,Medium,54.26
+W22,Ward 22,Garbage Overflow,45,17,12219,0.43,Low,53.54
+W06,Ward 6,Water Leakage,35,55,9712,0.88,Low,53.03
+W08,Ward 8,Water Leakage,38,43,9900,0.69,Low,52.28
+W01,Ward 1,Sewage Blockage,15,95,10827,0.46,Low,51.19
+W01,Ward 1,Potholes,28,16,14519,0.82,Medium,48.03
+W15,Ward 15,Potholes,15,60,13636,0.65,Low,46.18
+W06,Ward 6,Streetlight Failure,32,40,7225,0.69,Low,43.97
+W27,Ward 27,Sewage Blockage,30,20,8813,0.81,Medium,42.75
+W08,Ward 8,Streetlight Failure,20,20,10411,0.65,High,42.21
+W15,Ward 15,Potholes,19,45,8886,0.46,Medium,41.76
+W03,Ward 3,Sewage Blockage,14,21,12351,0.43,High,41.05
+W27,Ward 27,Water Leakage,22,37,8825,0.61,Low,38.68
+W14,Ward 14,Garbage Overflow,14,61,8312,0.42,Low,38.67
+W03,Ward 3,Streetlight Failure,10,10,11422,0.65,High,34.4
+W08,Ward 8,Garbage Overflow,15,14,7387,0.66,High,33.35
